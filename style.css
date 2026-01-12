@@ -1,0 +1,10 @@
+@charset "utf-8";
+
+body{
+    scroll-behavior: smooth;
+}
+
+.index{
+    text-align: center;
+    background-color: cornsilk;
+}
